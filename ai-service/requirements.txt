@@ -1,0 +1,6 @@
+flask
+groq
+python-dotenv
+flask-limiter
+requests
+redis
